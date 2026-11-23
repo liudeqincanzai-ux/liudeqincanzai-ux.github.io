@@ -77,7 +77,7 @@ const SITE_WEB = {
     "sub": "Toneby, a professional color processing tool // EST. 2026",
     "hosUrl": "",
     "hosLabel": "GET IT ON",
-    "hosStore": "HUAWEI APPGALLERY"
+    "hosStore": "APP GALLERY"
   },
   "numbers": [
     {
@@ -191,7 +191,7 @@ const SITE_WEB = {
     "playStore": "GOOGLE PLAY",
     "hosUrl": "",
     "hosLabel": "GET IT ON",
-    "hosStore": "HUAWEI APPGALLERY"
+    "hosStore": "APP GALLERY"
   },
   "footer": {
     "brand": "TONEBY",
@@ -283,7 +283,9 @@ const SITE_WEB = {
           }
         ],
         "eyebrow": "完全オフライン // ローカルレンダリングエンジン // 2026年始動",
-        "sub": "Toneby、プロフェッショナル向けカラー処理ツール // 2026年始動"
+        "sub": "Toneby、プロフェッショナル向けカラー処理ツール // 2026年始動",
+        "hosStore": "APP GALLERY",
+        "hosLabel": "今すぐ入手"
       },
       "numbers": [
         {
@@ -381,7 +383,9 @@ const SITE_WEB = {
       "cta": {
         "title": "カラーワークフローをアップグレードしましょう。",
         "playLabel": "今すぐ入手",
-        "playStore": "GOOGLE PLAY"
+        "playStore": "GOOGLE PLAY",
+        "hosStore": "APP GALLERY",
+        "hosLabel": "今すぐ入手"
       },
       "footer": {
         "privacyLabel": "プライバシーポリシー",
@@ -598,7 +602,9 @@ const SITE_WEB = {
           }
         ],
         "eyebrow": "完全离线 // 本地渲染引擎 // 始于 2026 年",
-        "sub": "Toneby，专业色彩处理工具 // 始于 2026 年"
+        "sub": "Toneby，专业色彩处理工具 // 始于 2026 年",
+        "hosStore": "APP GALLERY",
+        "hosLabel": "立即获取"
       },
       "numbers": [
         {
@@ -696,7 +702,9 @@ const SITE_WEB = {
       "cta": {
         "title": "升级您的色彩工作流程。",
         "playLabel": "立即获取",
-        "playStore": "GOOGLE PLAY"
+        "playStore": "GOOGLE PLAY",
+        "hosStore": "APP GALLERY",
+        "hosLabel": "立即获取"
       },
       "footer": {
         "privacyLabel": "隐私政策",
