@@ -75,7 +75,7 @@ const SITE_WEB = {
     "eyebrow": "Fully offline // Local rendering engine // Starting in 2026",
     "big": "TONEBY",
     "sub": "Toneby, a professional color processing tool // EST. 2026",
-    "hosUrl": "",
+    "hosUrl": "https://appgallery.huawei.com/app/detail?id=com.ahs.referencetonematch&channelId=SHARE&source=appshare",
     "hosLabel": "GET IT ON",
     "hosStore": "APP GALLERY"
   },
@@ -189,12 +189,12 @@ const SITE_WEB = {
     "playUrl": "https://play.google.com/store/apps/details?id=com.ahs.referencetonematch",
     "playLabel": "GET IT ON",
     "playStore": "GOOGLE PLAY",
-    "hosUrl": "",
+    "hosUrl": "https://appgallery.huawei.com/app/detail?id=com.ahs.referencetonematch&channelId=SHARE&source=appshare",
     "hosLabel": "GET IT ON",
     "hosStore": "APP GALLERY"
   },
   "footer": {
-    "brand": "TONEBY",
+    "brand": "Toneby",
     "privacyLabel": "Privacy Policy",
     "privacyHref": "privacy-policy.html",
     "termsLabel": "Terms of Service",
