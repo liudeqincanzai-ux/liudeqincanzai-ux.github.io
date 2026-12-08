@@ -106,7 +106,7 @@ const SITE_WEB = {
       "fig": "  ",
       "mod": "MODULE01",
       "title": "Quickly connect to the camera with one touch.",
-      "desc": "Your Olympus and OM system cameras can connect to Toneby via WiFi, and then you can import the photos from your camera into the app for editing and color grading. Here, you can import up to 50 photos at a time and apply the same color adjustments to them, keeping the LUTs and other settings consistent.",
+      "desc": "Your Olympus and OM system cameras can connect to Coloryes via WiFi, and then you can import the photos from your camera into the app for editing and color grading. Here, you can import up to 50 photos at a time and apply the same color adjustments to them, keeping the LUTs and other settings consistent.",
       "src": "assets/shots/画板 2.jpg"
     },
     {
@@ -310,7 +310,7 @@ const SITE_WEB = {
         {
           "mod": "モジュール01",
           "title": "ワンタッチでカメラに素早く接続。",
-          "desc": "お使いの Olympus および OM System カメラは WiFi 経由で Toneby に接続でき、カメラからアプリへ写真をインポートして編集やカラーグレーディングを行うことができます。一度に最大 50 枚の写真をインポートし、それらに同じ色調整を適用できるため、LUT やその他の設定を統一したまま保つことができます。"
+          "desc": "お使いの Olympus および OM System カメラは WiFi 経由で Coloryes に接続でき、カメラからアプリへ写真をインポートして編集やカラーグレーディングを行うことができます。一度に最大 50 枚の写真をインポートし、それらに同じ色調整を適用できるため、LUT やその他の設定を統一したまま保つことができます。"
         },
         {
           "fig": "イチジク。 02 // 05",
@@ -629,7 +629,7 @@ const SITE_WEB = {
         {
           "mod": "模块01",
           "title": "一键快速连接相机。",
-          "desc": "你的奥林巴斯和OM系统相机可以通过WiFi连接到Toneby，然后你可以把相机里的照片导入到应用里进行编辑和调色。在这里，你一次最多可以导入50张照片，并对它们应用相同的颜色调整，用LUTs和其他设置保持一致。"
+          "desc": "你的奥林巴斯和OM系统相机可以通过WiFi连接到Coloryes，然后你可以把相机里的照片导入到应用里进行编辑和调色。在这里，你一次最多可以导入50张照片，并对它们应用相同的颜色调整，用LUTs和其他设置保持一致。"
         },
         {
           "fig": "如图。 02 // 05",
