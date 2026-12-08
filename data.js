@@ -30,9 +30,9 @@ const SITE_WEB = {
     ]
   },
   "hero": {
-    "meta": "Toneby, a professional color processing tool // EST. 2026",
+    "meta": "Coloryes, a professional color processing tool // EST. 2026",
     "title": "TONEBY: FILM COLOR<br>GRADING CAMERA.",
-    "intro": "Transform your phone into a film camera with Fni Cam by Toneby, which brings an authentic film aesthetic to your smartphone through genuine 3D LUTs, film grain effects, and real-time LUT processing. The app also integrates with Olympus and OM System cameras, allowing you to import photos directly into the Toneby workspace for editing and color grading. You can utilize features such as dual LUTs, curve adjustments, color grading, film grain, halation effects, and cropping, with support for batch processing up to 50 photos; additionally, it enables you to match the color tone of any reference image. All processing is performed locally on the device.",
+    "intro": "Transform your phone into a film camera with Fni Cam by Coloryes, which brings an authentic film aesthetic to your smartphone through genuine 3D LUTs, film grain effects, and real-time LUT processing. The app also integrates with Olympus and OM System cameras, allowing you to import photos directly into the Coloryes workspace for editing and color grading. You can utilize features such as dual LUTs, curve adjustments, color grading, film grain, halation effects, and cropping, with support for batch processing up to 50 photos; additionally, it enables you to match the color tone of any reference image. All processing is performed locally on the device.",
     "playUrl": "https://play.google.com/store/apps/details?id=com.ahs.referencetonematch",
     "playLabel": "GET IT ON",
     "playStore": "GOOGLE PLAY",
@@ -74,7 +74,7 @@ const SITE_WEB = {
     ],
     "eyebrow": "Fully offline // Local rendering engine // Starting in 2026",
     "big": "Coloryes",
-    "sub": "Toneby, a professional color processing tool // EST. 2026",
+    "sub": "Coloryes, a professional color processing tool // EST. 2026",
     "hosUrl": "https://appgallery.huawei.com/app/detail?id=com.ahs.referencetonematch&channelId=SHARE&source=appshare",
     "hosLabel": "GET IT ON",
     "hosStore": "APP GALLERY"
@@ -266,9 +266,9 @@ const SITE_WEB = {
         ]
       },
       "hero": {
-        "meta": "Toneby、プロフェッショナル向けカラー処理ツール // 2026年始動",
+        "meta": "Coloryes、プロフェッショナル向けカラー処理ツール // 2026年始動",
         "title": "TONEBY: フィルムカラー<br>グレーディングカメラ。",
-        "intro": "Tonebyの「Fni Cam」は、お使いのスマートフォンを本格的なフィルムカメラへと変身させ、リアルな3D LUT、フィルムグレイン（粒子感）、リアルタイムLUT処理機能によって、本物のフィルムのような質感を再現します。また、オリンパスやOM Systemのカメラとの連携にも対応しており、カメラ内の写真を直接Tonebyのワークスペースに読み込んで編集やカラーグレーディングを行うことが可能です。デュアルLUT、トーンカーブ調整、カラーグレーディング、フィルムグレイン、ハレーション効果、トリミングなどの機能を備え、最大50枚の写真を一括処理できるほか、任意の参考画像のトーンを再現する機能も搭載しています。すべての処理はデバイス上でローカルに行われます。",
+        "intro": "Coloryesの「Fni Cam」は、お使いのスマートフォンを本格的なフィルムカメラへと変身させ、リアルな3D LUT、フィルムグレイン（粒子感）、リアルタイムLUT処理機能によって、本物のフィルムのような質感を再現します。また、オリンパスやOM Systemのカメラとの連携にも対応しており、カメラ内の写真を直接Coloryesのワークスペースに読み込んで編集やカラーグレーディングを行うことが可能です。デュアルLUT、トーンカーブ調整、カラーグレーディング、フィルムグレイン、ハレーション効果、トリミングなどの機能を備え、最大50枚の写真を一括処理できるほか、任意の参考画像のトーンを再現する機能も搭載しています。すべての処理はデバイス上でローカルに行われます。",
         "playLabel": "今すぐ入手",
         "playStore": "GOOGLE PLAY",
         "groups": [
@@ -283,7 +283,7 @@ const SITE_WEB = {
           }
         ],
         "eyebrow": "完全オフライン // ローカルレンダリングエンジン // 2026年始動",
-        "sub": "Toneby、プロフェッショナル向けカラー処理ツール // 2026年始動",
+        "sub": "Coloryes、プロフェッショナル向けカラー処理ツール // 2026年始動",
         "hosStore": "APP GALLERY",
         "hosLabel": "今すぐ入手"
       },
@@ -585,9 +585,9 @@ const SITE_WEB = {
         ]
       },
       "hero": {
-        "meta": "Toneby，专业色彩处理工具 // 始于 2026 年",
+        "meta": "Coloryes，专业色彩处理工具 // 始于 2026 年",
         "title": "TONEBY：胶片色彩<br>分级相机。",
-        "intro": "将您的手机变为胶片相机，Toneby 推出的 Fni Cam 为您的智能手机带来地道的胶片质感，具备真实的 3D LUT、胶片颗粒效果以及实时 LUT 处理功能。该应用还支持与奥林巴斯及 OM System 相机联动，可直接将相机中的照片导入 Toneby 工作区进行编辑与调色，您可以使用双重 LUT、曲线调整、调色、胶片颗粒、光晕效果及裁剪等功能，并支持批量处理多达 50 张照片，此外，还能让您匹配任意参考图的色调。所有处理均在设备上本地完成。",
+        "intro": "将您的手机变为胶片相机，Coloryes 推出的 Fni Cam 为您的智能手机带来地道的胶片质感，具备真实的 3D LUT、胶片颗粒效果以及实时 LUT 处理功能。该应用还支持与奥林巴斯及 OM System 相机联动，可直接将相机中的照片导入 Coloryes 工作区进行编辑与调色，您可以使用双重 LUT、曲线调整、调色、胶片颗粒、光晕效果及裁剪等功能，并支持批量处理多达 50 张照片，此外，还能让您匹配任意参考图的色调。所有处理均在设备上本地完成。",
         "playLabel": "立即获取",
         "playStore": "GOOGLE PLAY",
         "groups": [
@@ -602,7 +602,7 @@ const SITE_WEB = {
           }
         ],
         "eyebrow": "完全离线 // 本地渲染引擎 // 始于 2026 年",
-        "sub": "Toneby，专业色彩处理工具 // 始于 2026 年",
+        "sub": "Coloryes，专业色彩处理工具 // 始于 2026 年",
         "hosStore": "APP GALLERY",
         "hosLabel": "立即获取"
       },
