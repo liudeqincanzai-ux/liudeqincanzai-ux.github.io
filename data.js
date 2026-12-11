@@ -194,12 +194,12 @@ const SITE_WEB = {
     "hosStore": "APP GALLERY"
   },
   "footer": {
-    "brand": "Toneby",
+    "brand": "Coloryes",
     "privacyLabel": "Privacy Policy",
     "privacyHref": "privacy-policy.html",
     "termsLabel": "Terms of Service",
     "termsHref": "terms-of-service.html",
-    "copy": "© 2026 Toneby. All rights reserved."
+    "copy": "© 2026 Coloryes. All rights reserved."
   },
   "compare": [
     {
@@ -390,7 +390,7 @@ const SITE_WEB = {
       "footer": {
         "privacyLabel": "プライバシーポリシー",
         "termsLabel": "利用規約",
-        "copy": "© 2026 Toneby。All rights reserved."
+        "copy": "© 2026 Coloryes。All rights reserved."
       },
       "faqEyebrow": "よくある質問 // サポート",
       "faqDesc": "TonebyのPro機能、カラーエンジン、プライバシー機能、カスタムプリセット対応についてのよくある質問の回答。",
@@ -709,7 +709,7 @@ const SITE_WEB = {
       "footer": {
         "privacyLabel": "隐私政策",
         "termsLabel": "服务条款",
-        "copy": "© 2026 Toneby。保留所有权利。"
+        "copy": "© 2026 Coloryes。保留所有权利。"
       },
       "faqEyebrow": "常见问题解答 // 支持",
       "faqDesc": "回答关于 Toneby 的Pro功能、调色引擎、隐私功能和自定义预设支持的常见问题答案。",
